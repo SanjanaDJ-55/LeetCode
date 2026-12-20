@@ -1,18 +1,18 @@
 class Solution {
     public int search(int[] nums, int target) {
         int n = nums.length;
-        int i =0;
-        int j =n -1;
-        while(i<=j){
-            int m = i+(j-i)/2;
+        int a = 0;
+        int b = n-1;
+        while(a<=b){
+            int m = a +(b-a)/2;
             if(target == nums[m]){
                 return m;
             }
             else if(target>nums[m]){
-                i = m+1;
+                a = m+1;
             }
             else{
-                j=m-1;
+                b = m-1;
             }
         }
         return -1;
